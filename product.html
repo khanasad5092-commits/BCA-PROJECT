@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products - Urban Cloth Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f8;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    header a {
+      margin-top: 10px;
+      display: inline-block;
+      background: #e67e22;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .page-intro {
+      max-width: 1040px;
+      margin: 36px auto 0;
+      padding: 0 20px;
+    }
+    .page-intro h2 {
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 14px;
+    }
+    .page-intro p {
+      line-height: 1.75;
+      color: #555;
+      margin: 0;
+      max-width: 760px;
+    }
+    .product-grid {
+      max-width: 1120px;
+      margin: 30px auto 40px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(240px, 1fr));
+      gap: 22px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+    .product-card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .product-card .info {
+      padding: 20px;
+    }
+    .product-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      color: #2c3e50;
+    }
+    .product-card p {
+      margin: 0 0 16px;
+      line-height: 1.6;
+      color: #666;
+    }
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #e67e22;
+    }
+    footer {
+      background: #34495e;
+      color: white;
+      padding: 22px 20px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 860px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      header {
+        text-align: center;
+      }
+      header a {
+        margin: 14px auto 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Products</h1>
+    <div>
+      <a href="index.html" style="margin-right:12px;">Back to Home</a>
+      <a href="contact.html" style="background:#34495e;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;">Contact Us</a>
+    </div>
+  </header>
+  <section class="page-intro">
+    <h2>Latest fashion for every season</h2>
+    <p>Explore selected outfits, accessories, and comfortable everyday wear. Each product page helps your customer find the right size, style, and price quickly.</p>
+  </section>
+  <section class="product-grid">
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="Stylish summer dress" />
+      <div class="info">
+        <h3>Summer Linen Dress</h3>
+        <p>Lightweight design with breathable linen fabric, perfect for warm days and evening outings.</p>
+        <div class="price">₹999</div>
+      </div>
+    </article>
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Casual shirt" />
+      <div class="info">
+        <h3>Casual Shirt</h3>
+        <p>Premium cotton shirt with modern fit, ideal for casual work and weekend wear.</p>
+        <div class="price">₹799</div>
+      </div>
+    </article>
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1503342452485-86f58b73af78?auto=format&fit=crop&w=900&q=80" alt="Jeans and jacket" />
+      <div class="info">
+        <h3>Denim Jacket</h3>
+        <p>Stylish denim jacket for a rugged look, paired easily with jeans or trousers.</p>
+        <div class="price">₹1499</div>
+      </div>
+    </article>
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=900&q=80" alt="Fashion sneakers" />
+      <div class="info">
+        <h3>Comfort Sneakers</h3>
+        <p>Soft sole and sporty silhouette deliver all-day comfort with a stylish edge.</p>
+        <div class="price">₹1299</div>
+      </div>
+    </article>
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80" alt="Classic watch" />
+      <div class="info">
+        <h3>Classic Watch</h3>
+        <p>Elegant wristwatch with minimalist design, ideal for both work and special occasions.</p>
+        <div class="price">₹2199</div>
+      </div>
+    </article>
+    <article class="product-card">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Men's shirt" />
+      <div class="info">
+        <h3>Smart Casual Shirt</h3>
+        <p>Timeless style with a tailored fit that looks sharp and feels comfortable.</p>
+        <div class="price">₹899</div>
+      </div>
+    </article>
+  </section>
+  <footer>
+    <p>Urban Cloth Shop • Stylish products for modern shoppers.</p>
+  </footer>
+</body>
+</html>

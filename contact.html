@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Contact - Urban Cloth Shop</title>
+	<style>
+		body {
+			margin: 0;
+			font-family: Arial, sans-serif;
+			background: #f4f4f8;
+			color: #333;
+		}
+		header {
+			background: #2c3e50;
+			color: white;
+			padding: 18px 20px;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			flex-wrap: wrap;
+		}
+		header h1 {
+			margin: 0;
+			font-size: 1.8rem;
+		}
+		header a {
+			margin-top: 10px;
+			display: inline-block;
+			background: #e67e22;
+			color: white;
+			text-decoration: none;
+			padding: 12px 20px;
+			border-radius: 8px;
+			font-weight: bold;
+		}
+		.page-intro {
+			max-width: 1040px;
+			margin: 36px auto 0;
+			padding: 0 20px;
+		}
+		.page-intro h2 {
+			font-size: 2.2rem;
+			color: #2c3e50;
+			margin-bottom: 14px;
+		}
+		.page-intro p {
+			line-height: 1.75;
+			color: #555;
+			margin: 0;
+			max-width: 760px;
+		}
+		.contact-grid {
+			max-width: 1120px;
+			margin: 30px auto 40px;
+			padding: 0 20px;
+			display: grid;
+			grid-template-columns: 1.1fr 0.9fr;
+			gap: 24px;
+		}
+		.contact-info,
+		.contact-form {
+			background: white;
+			border-radius: 18px;
+			padding: 24px;
+			box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+		}
+		.contact-info h3,
+		.contact-form h3 {
+			margin-top: 0;
+			color: #2c3e50;
+		}
+		.contact-info p,
+		.contact-form label,
+		.contact-form textarea,
+		.contact-form input {
+			color: #555;
+			line-height: 1.7;
+		}
+		.contact-info p {
+			margin: 12px 0;
+		}
+		.contact-form label {
+			display: block;
+			margin: 16px 0 8px;
+			font-weight: bold;
+		}
+		.contact-form input,
+		.contact-form textarea {
+			width: 100%;
+			padding: 14px 16px;
+			border: 1px solid #d6d9df;
+			border-radius: 10px;
+			font-size: 1rem;
+			background: #f7f8fa;
+			resize: vertical;
+		}
+		.contact-form textarea {
+			min-height: 160px;
+		}
+		.contact-form button {
+			margin-top: 18px;
+			padding: 14px 24px;
+			background: #e67e22;
+			color: white;
+			border: none;
+			border-radius: 10px;
+			font-size: 1rem;
+			font-weight: bold;
+			cursor: pointer;
+			transition: background 0.25s ease;
+		}
+		.contact-form button:hover {
+			background: #d35400;
+		}
+		footer {
+			background: #34495e;
+			color: white;
+			padding: 22px 20px;
+			text-align: center;
+			font-size: 0.95rem;
+		}
+		@media (max-width: 860px) {
+			.contact-grid {
+				grid-template-columns: 1fr;
+			}
+			header {
+				text-align: center;
+			}
+			header a {
+				margin: 14px auto 0;
+			}
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>Contact Us</h1>
+		<a href="index.html">Home</a>
+	</header>
+	<section class="page-intro">
+		<h2>Questions? We're here to help.</h2>
+		<p>Send us a message and our customer support team will respond as soon as possible. You can also reach us by phone or email.</p>
+	</section>
+	<section class="contact-grid">
+		<div class="contact-info">
+			<h3>Contact details</h3>
+			<p><strong>Phone:</strong> +91 9368632373</p>
+			<p><strong>Email:</strong> khanasad5092@gmail.com</p>
+			<p><strong>Address:</strong> KHAN COLLECTIONS SAHARANPUR, India</p>
+			<h3>Store hours</h3>
+			<p>Monday – Friday: 10:00 AM – 8:00 PM</p>
+			<p>Saturday – Sunday: 11:00 AM – 6:00 PM</p>
+		</div>
+		<div class="contact-form">
+			<h3>Send a message</h3>
+			<form>
+				<label for="name">Name</label>
+				<input type="text" id="name" name="name" placeholder="Your name" required />
+				<label for="email">Email</label>
+				<input type="email" id="email" name="email" placeholder="you@example.com" required />
+				<label for="message">Message</label>
+				<textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+				<button type="submit">Send Message</button>
+			</form>
+		</div>
+	</section>
+	<footer>
+		<p>Urban Cloth Shop • Stylish products for modern shoppers.</p>
+	</footer>
+</body>
+</html>
